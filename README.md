@@ -1,7 +1,7 @@
 # Kallicode Backend
 
 Monorepo del backend de Kallicode: API del Portal Cliente (`/api/v1`), webhooks de integraciones (`/api/v1/webhooks`), API interna del pipeline (`/internal/v1`) y workers asíncronos.
-
+Repositorio actual del codigo del proyecto: https://github.com/Juanjomcf/kallicode-backend-pr-juanjo/tree/demo-online
 **Stack:** FastAPI · PostgreSQL 16 + pgvector · Redis Streams · multi-tenant con RLS
 
 ## Documentos de referencia
